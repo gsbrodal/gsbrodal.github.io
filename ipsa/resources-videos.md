@@ -45,7 +45,8 @@ Raymond Hettinger is a core contributer to Python. In this talk he talks about t
   allowfullscreen="">
 </iframe>
 
-Raymond Hettinger, _Modern Python Dictionaries - A confluence of a dozen great ideas_. Conference talk at PyCon 2016. [1:07:40]
+Raymond Hettinger, 
+(_Modern Python Dictionaries - A confluence of a dozen great ideas_). Conference talk at PyCon 2016. [1:07:40]
 
 In this talk Raymond Hettinger covers the ideas that led to the internal implementation of dictionaries in Python 3.6.
 </div>
