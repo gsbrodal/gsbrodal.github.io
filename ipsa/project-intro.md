@@ -8,7 +8,7 @@ The goal of the final project is to do some concrete Python implementation and d
 
 * _Visualization of data_. E.g., matplotlib output. The plots should be included in an appendix to the report, that does not count towards the page count, or alternatively embedded in a Jupyter file.
 
-* _Video_. An approximate **3-5 minutes** video where you demonstrate and explain your code.
+* _Video_. A **3-5 minutes** video where you demonstrate and explain your code.
 
 ## Project report
 
@@ -84,10 +84,11 @@ The project deliverables will be scored according to the below rubric.
           major misunderstandings</td>
       <td>The basic ideas are described but details are missing</td>
       <td>Overall good video but for some aspects the level of detail/precision could be higher</td>
-      <td>Solid video, clearly showing that the program works correctly, 
-          clear explanations of how the program works, 
+      <td>Solid video, 
+          clearly showing that the program works correctly, 
           demonstrates how the program runs on various inputs 
-          (e.g., easy/hard, small/big, general/special cases)
+          (e.g., easy/hard, small/big, general/special cases), 
+          clear explanations of how the program is structured and works
       </td>
     </tr>
   </tbody>
