@@ -6,8 +6,8 @@ This page contains the public content for the course _Introduction to Programmin
 
 The courses is listed in the Aarhus University course catalogue with the two entries:
 
-* [Introduction to Programming with Scientific Applications (DK)](https://kursuskatalog.au.dk/en/course/138411/Introduction-to-Programming-with-Scientific-Applications)
-* [Introduction to Programming with Scientific Applications (EN)](https://kursuskatalog.au.dk/en/course/136445/Introduction-to-Programming-with-Scientific-Applications-EN)
+* [Introduction to Programming with Scientific Applications (DK)](https://kursuskatalog.au.dk/en/course/145067/Introduktion-til-programmering-med-videnskabelige-anvendelser)
+* [Introduction to Programming with Scientific Applications (EN)](https://kursuskatalog.au.dk/en/course/145062/Introduction-to-Programming-with-Scientific-Applications-EN)
 
 Class lists, discussions, student assignment submissions and feedback are handled using Aarhus University's learning management system Brightspace at [brightspace.au.dk](https://brightspace.au.dk/).
 

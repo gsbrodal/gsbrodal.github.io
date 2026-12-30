@@ -1,6 +1,6 @@
 # Information on Final Project
 
-The goal of the final project is to do some concrete Python implementation and documenting it in a short report.  The project can be done in groups with 1-3 students.  There are three deliverables for the final project that should be handed in:
+The goal of the final project is to do some concrete Python implementation and documenting it in a short **report** and **video**.  The project can be done in groups with 1-3 students.  There are three deliverables for the final project that should be handed in:
 
 * _Python code_. Either plain Python 3 code in one or more .py files, or Python 3 code embedded into a Jupyter file.
 * _A report_ - **maximum 4 pages**. The front page must contain the information listed below (the front page does not count towards the page count).

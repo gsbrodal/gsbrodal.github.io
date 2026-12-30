@@ -9,6 +9,9 @@ are not required for a correct solution.
 The questions files contain 5 test cases per problem,
 whereas the answer files contain 5 additional test cases per problem.
 
+* August 2026 [
+  questions [dk](exams/ipsa26r-dk.zip) | [en](exams/ipsa26r-en.zip),
+  [answers](exams/ipsa26r-answers.zip) ]
 * June 2026 [
   questions [dk](exams/ipsa26dk.zip) | [en](exams/ipsa26en.zip),
   [answers](exams/ipsa26answers.zip) ]
