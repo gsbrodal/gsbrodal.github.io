@@ -3,7 +3,7 @@
 INTRODUKTION TIL PROGRAMMERING MED VIDENSKABELIGE ANVENDELSER
 =============================================================
 
-  * Eksamen 20. juni 2026.
+  * Eksamen 19. juni 2027.
 
   * Hjælpemidler: Egen computer, internetadgang ikke tilladt (bortset fra til at
     hente eksamensformuleringen og at aflevere ens eksamensbesvarelse på
@@ -63,7 +63,7 @@ INTRODUKTION TIL PROGRAMMERING MED VIDENSKABELIGE ANVENDELSER
     kontrol, vil indholdet af run_tests.log blive sammenholdet med resultatet af
     den efterfølgende evaluering.
  
-  * Opgaverne skal laves i Python 3.14. Der må kun bruges de standard moduler
+  * Opgaverne skal laves i Python 3.15. Der må kun bruges de standard moduler
     der følger med Python (jævnfør https://docs.python.org/3/library/,
     f.eks. random, math, collections, etc., ).
 
@@ -101,7 +101,7 @@ INTRODUKTION TIL PROGRAMMERING MED VIDENSKABELIGE ANVENDELSER
 INTRODUCTION TO PROGRAMMING WITH SCIENTIFIC APPLICATIONS
 ========================================================
 
-  * Exam June 20, 2026.
+  * Exam June 19, 2027.
 
   * Aids: Own computer, internet access not allowed (except for downloading the
     exam and submitting your exam answers on wiseflow.au.dk, and running the
@@ -162,7 +162,7 @@ INTRODUCTION TO PROGRAMMING WITH SCIENTIFIC APPLICATIONS
     of run_tests.log is compared with subsequent testing to ensure consistent
     evaluation with the score you experienced obtained during the exam.
  
-  * The questions should be answered using Python 3.14. You are only allowed to 
+  * The questions should be answered using Python 3.15. You are only allowed to 
     use the standard modules installed with Python (cf. 
     https://docs.python.org/3/library/, e.g., random, math, collections, etc.).
 

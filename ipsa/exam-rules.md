@@ -18,9 +18,9 @@ At most one screen is allowed, max 17 inches (see §4,
 
 _Accessing the internet is not allowed during the exam, except for downloading the exam questions, submitting your exam answers, and for running the WISEflow Device Monitor._
 
-_It is exam cheating, if you use an AI assistant for the exam (ChatGPT, GitHub Copilot, etc.). Locally installed AI assistants on your computer are also not allowed.
+_It is exam cheating, if you use an AI assistant for the exam (ChatGPT, GitHub Copilot, etc.). Locally installed AI assistants on your computer are also not allowed._
 
-_**New for the exam June 2026**: For those registered for the Danish version of the course, the [`__`README`__`.txt](__README__.txt) file and the problem statements will be both in Danish and English ([example](exam-question-dk-en.py), originally Problem G, exam August 2025). Searching the internet is **not allowed** during the exam (using AI assistants are still not allowed, neither online or locally on your computer)._
+_For those registered for the Danish version of the course, the [`__`README`__`.txt](__README__.txt) file and the problem statements will be both in Danish and English ([example](exam-question-dk-en.py), originally Problem G, exam August 2025)._
 
 ## WISEflow and Linux
 
@@ -44,7 +44,7 @@ Since your are not allowed to access the internet during the exam, it is importa
 
 * A working Python installation and code editor (IDE, e.g., IDLE). Remember to disable any integrated AI assistant.
 * Relevant language documentation, e.g., from [docs.python.org/3/](https://docs.python.org/3/) 
-  download [python-3.14-docs-pdf-a4.zip](https://docs.python.org/3/archives/python-3.14-docs-pdf-a4.zip) (contains in particular the files _tutorial.pdf_, _library.pdf_, and _reference.pdf_).
+  download [python-3.15-docs-html.zip](https://docs.python.org/3.15/archives/python-3.15-docs-html.zip) (contains in particular sections on _Tutorial_, _Library reference_, and _Language reference_).
 * [Course slides](slides/all-slides.pdf) and [code from course slides](slides/code.zip).
 * [Past exams and solutions](exam-past).
 * Your solutions to the exercises made throughout the semester and the [exercise statements](exercises).
