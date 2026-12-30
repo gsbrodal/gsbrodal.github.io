@@ -5,7 +5,7 @@
 
 John V. Guttag. [_Introduction to Computation and Programming Using Python With Application to Computational Modeling and Understanding Data_](https://mitpress.mit.edu/books/introduction-computation-and-programming-using-python-third-edition). Third Edition. 664 pages. MIT Press, 2021. ISBN: 9780262542364.
 
-Recommended textbook for the free online course [_Introduction to Computer Science and Programming Using Python_](https://www.edx.org/course/introduction-to-computer-science-and-programming-7) and [_Introduction to Computational Thinking and Data Science_](https://www.edx.org/course/introduction-computational-thinking-data-mitx-6-00-2x-6) offered by MITx on edX.
+Recommended textbook for the free online course [_Introduction to Computer Science and Programming Using Python_](https://learn.mit.edu/courses/course-v1:MITxT+6.00.1x) and [_Introduction to Computational Thinking and Data Science_](https://learn.mit.edu/courses/course-v1:MITxT+6.00.2x) offered by MITx.
 </div>
 
 <div markdown="1" class="float-left">
@@ -17,9 +17,9 @@ Free online interactive book with a short introduction to the Python language bu
 </div>
 
 <div markdown="1" class="float-left">
-<img src="think_python2e.jpg" width="100">
+<img src="think_python3e.jpg" width="100">
 
-Allen B. Downey. [_Think Python 2nd Edition_](http://greenteapress.com/wp/think-python-2e/). Green Tea Press.
+Allen B. Downey. [_Think Python_](https://allendowney.github.io/ThinkPython/). 3rd Edition. Green Tea Press.
 
 Free book.
 </div>
@@ -27,9 +27,9 @@ Free book.
 ## Python vs other programming languages
 
 <div markdown="1" class="float-left">
-<img src="miller.jpg" width="100">
+<img src="miller-pearce.jpg" width="100">
 
-Brad Miller, [_Java for Python Programmers_](https://runestone.academy/ns/books/published/java4python/index.html). Runestone Interactive.
+Brad Miller, [_Java for Python Programmers_](https://runestone.academy/ns/books/published/java4py2/java4py2.html). 2nd Edition. Runestone Interactive.
 
 Short online interactive note that describes the differences between Python and Java though a sequence of examples.
 </div>

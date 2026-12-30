@@ -128,9 +128,9 @@ If `J` = 0 or _x_<sub>0</sub>(`A`) = _x_<sub>0</sub>(`B`), then only `[B]` is re
 
 _The following tasks are optional._
 
-In the previous tasks you were given CSV-files with the description of proteins only containing one chain. The following tasks ask you to download protein descriptions from the Biological Magnetic Resonance Data Bank (BMRB, [bmrb.wisc.edu](http://www.bmrb.wisc.edu) containing an arbitrary number of chains. In the data bank each data set for a molecule has a unique _Entry_ID_ value. Each chain is identified by a unique _Entity_ID_. Each amino acid in a chain has a unique _Seq_ID_ (and amino type _Comp_ID_) and each atom in an amino acid has again a unique _Atom_ID_.
+In the previous tasks you were given CSV-files with the description of proteins only containing one chain. The following tasks ask you to download protein descriptions from the Biological Magnetic Resonance Data Bank (BMRB, [bmrb.io](https://bmrb.io/) containing an arbitrary number of chains. In the data bank each data set for a molecule has a unique _Entry_ID_ value. Each chain is identified by a unique _Entity_ID_. Each amino acid in a chain has a unique _Seq_ID_ (and amino type _Comp_ID_) and each atom in an amino acid has again a unique _Atom_ID_.
 
-14.  Download the file [Atom_chem_shift.csv](http://www.bmrb.wisc.edu/ftp/pub/bmrb/relational_tables/nmr-star3.1/Atom_chem_shift.csv) (700+ MB) from [www.bmrb.wisc.edu](http://www.bmrb.wisc.edu) > Bulk access > [CSV relational data tables](http://www.bmrb.wisc.edu/ftp/pub/bmrb/relational_tables/nmr-star3.1).  This file contains the atom shift data for _all_ data sets on the web site.
+14.  Download the file [Atom_chem_shift.csv](https://bmrb.io/ftp/pub/bmrb/relational_tables/nmr-star3.1/Atom_chem_shift.csv) (700+ MB) from [bmrb.io](https://bmrb.io/) > Bulk access > [CSV relational data tables](https://bmrb.io/ftp/pub/bmrb/relational_tables/nmr-star3.1).  This file contains the atom shift data for _all_ data sets on the web site.
 
 15.  Write a function `csv_extract` that given a value _Entry_ID_, from Atom_chem_shift.csv extracts all rows with value _Entry_ID_ in column `Entry_ID` and outputs the resulting rows to a new CSV-file. Test this with _Entry_ID_ = 68  and _Entry_ID_ = 6203. The result for _Entry_ID_ = 68 should be the 556 atoms as provided in the file [68_ubiquitin.csv](68_ubiquitin.csv) (but with additional columns). The result for _Entry_ID_ = 6203 should be a file with a header row plus 329 data rows (atoms) for ThrB12-DKP-insulin.
 
@@ -138,7 +138,7 @@ In the previous tasks you were given CSV-files with the description of proteins 
 
 16.  Update the function `split_comps` to be able to handle more than one chain of amino acids. In particular each comp should now be identified not only by Seq_ID but by the pair (Entity_ID, Seq_id).
 
-17.  Extract data for ThrB12-DKP-insulin (`Entry_ID` = 6203) from Atom_chem_shift.csv and plot the resulting simulated spectrum for input<sub>MHz</sub> = 500 MHz.  Note that the data for ThrB12-DKP-insulin consists of two chains of 131 and 198 atoms, respectively.  You can find the Entry_ID value for your favorite protein by searching the BMRB data base at [www.bmrb.wisc.edu](http://www.bmrb.wisc.edu).
+17.  Extract data for ThrB12-DKP-insulin (`Entry_ID` = 6203) from Atom_chem_shift.csv and plot the resulting simulated spectrum for input<sub>MHz</sub> = 500 MHz.  Note that the data for ThrB12-DKP-insulin consists of two chains of 131 and 198 atoms, respectively.  You can find the Entry_ID value for your favorite protein by searching the BMRB data base at [bmrb.io](https://bmrb.io).
 
 
 | Protein            | Uncoupled peaks | Coupled peaks |

@@ -9,7 +9,7 @@ The courses is listed in the Aarhus University course catalogue with the two ent
 * [Introduction to Programming with Scientific Applications (DK)](https://kursuskatalog.au.dk/en/course/145067/Introduktion-til-programmering-med-videnskabelige-anvendelser)
 * [Introduction to Programming with Scientific Applications (EN)](https://kursuskatalog.au.dk/en/course/145062/Introduction-to-Programming-with-Scientific-Applications-EN)
 
-Class lists, discussions, student assignment submissions and feedback are handled using Aarhus University's learning management system Brightspace at [brightspace.au.dk](https://brightspace.au.dk/).
+Class lists, discussions, student assignment submissions and feedback are handled using Aarhus University's learning management system Brightspace at [brightspace.au.dk](https://brightspace.au.dk/). This requires login and is only accessible for students registered for the course.
 
 The course gives an introduction to the Python 3 programming language and applications using Python.  Throughout the course students are encouraged to seek online information in, e.g., the Python language specification.
 
