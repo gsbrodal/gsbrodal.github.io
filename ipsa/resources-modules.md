@@ -35,4 +35,4 @@ Below is a list of resources for information on Python. For information on speci
   [pandas.pydata.org](https://pandas.pydata.org/)
 * Jupyter - Web application for creating and sharing computational documents:
   [jupyter.org](https://jupyter.org/)
-* Visit the Python Package Index [pypi.org](https://pypi.org) for exploring +400.000 projects
+* Visit the Python Package Index [pypi.org](https://pypi.org) for exploring more than 950.000 projects!

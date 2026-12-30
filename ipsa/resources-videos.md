@@ -5,7 +5,7 @@ There are numerous videos available on the Internet on Python, e.g. on [Youtube]
 ## Some technical Python videos
 
 * Raymond Hettinger, 
-  [<img src="youtube.png" class="icon">_What makes Python Awesome ?_](https://www.youtube.com/watch?v=NfngrdLv9ZQ).
+  [<img src="youtube.png" class="icon"> _What makes Python Awesome ?_](https://www.youtube.com/watch?v=NfngrdLv9ZQ).
   Keynote talk at PyCon US 2013. [42:56]
 
 * Raymond Hettinger, 
