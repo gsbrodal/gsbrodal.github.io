@@ -17,10 +17,10 @@ _Hint_. Use the `minimize` function from the module `scipy.optimize`.
 
 Next we want to find _two_ points _q_<sub>1</sub> and _q_<sub>2</sub> such that the perpendicular bisector of _q_<sub>1</sub> and _q_<sub>2</sub> partitions the point set into the points closest to _q_<sub>1</sub> and those closest to _q_<sub>2</sub>. We want to find two points _q_<sub>1</sub> and _q_<sub>2</sub> such that the sum of distances to the nearest point of _q_<sub>1</sub> and _q_<sub>2</sub> is minimized, i.e. &sum;<sub>_i_=1.._n_</sub> min(&#124;_p_<sub>_i_</sub> - _q_<sub>1</sub>&#124;, &#124;_p_<sub>_i_</sub> - _q_<sub>2</sub>&#124;) is minimized.
 
-To solve this problem one essentially has to consider all possible bisection lines, and to find the geometric median on both sides of the bisector, e.g. using the algorithm from the first question. Assuming no three points are on a line, it is sufficient to consider all _n_(_n_-1)/2 bisector lines that go through two input points, and for each bisector line to consider the [two cases](two-geometric-medians.pdf) where the two points on the line both are considered to be to the left or to the right of the line.
+To solve this problem one essentially has to consider all possible bisection lines, and to find the geometric median on both sides of the bisector, e.g., using the algorithm from the first question. Assuming no three points are on a line, it is sufficient to consider all _n_(_n_-1)/2 bisector lines that go through two input points, and for each bisector line to consider the [two cases](two-geometric-medians.pdf) where the two points on the line both are considered to be to the left or to the right of the line.
 
 4. Create a function `two_geometric_medians` that give a list of points _p_<sub>1</sub>, ..., _p<sub>n</sub>_ computes two points _q_<sub>1</sub> and _q_<sub>2</sub> minimizing &sum;<sub>_i_=1.._n_</sub> min(&#124;_p<sub>i</sub>_ - _q_<sub>1</sub>&#124;, &#124;_p<sub>i</sub>_ - _q_<sub>2</sub>&#124;).  It can be assumed that no three points are on a line.
 
 5. Visualize your solution, showing imput points, _q_<sub>1</sub> and _q_<sub>2</sub>, and the perpendicular bisector between _q_<sub>1</sub> and _q_<sub>2</sub>.
 
-6. _Optional_. Extend your solution to handle the case where three or more points can be on a line. E.g. what is your solution if you have four points on a line?
+6. _Optional_. Extend your solution to handle the case where three or more points can be on a line. E.g., what is your solution if you have four points on a line?

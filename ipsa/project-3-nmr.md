@@ -10,7 +10,7 @@ The approximate fingerprint of a protein should be computed based on data availa
 
 Protein molecules consist of one or more chains of amino acid residues. In the mandatory part of this project we will only consider proteins with one chain. Each amino acid in such a chain is identified by a a unique _Seq_ID_, an integer starting with one for the first amino acid in the sequence. The amino type is identified by _Comp_ID_ (three letter abbreviation). Each atom in an amino acid has again a unique _Atom_ID_, where the first character is the atom type (i.e. in this project always H).
 
-This project consists of the below tasks. Please remember to split your code into logical units, e.g. by introducing functions for various (recurring) subtasks.
+This project consists of the below tasks. Please remember to split your code into logical units, e.g., by introducing functions for various (recurring) subtasks.
 
 [<img src="nmr_tasks.png" width="45%" class="right">](nmr_tasks.png)
 
@@ -34,7 +34,7 @@ This project consists of the below tasks. Please remember to split your code int
     Plot three Lorentz lines for the parameters (_x_<sub>0</sub>, _height_, _width_) being (-5, 5, 1), (2, 2, 6), and (5, 3, 0.5) for  _x_ &isin; [-10,10].
     Plot also the _sum_ of the three curves. Note that the area below a general Lorentz line is &pi; &middot; _height_ &middot; _width_ / 2.
 
-4.  Our basic assumption is that each atom in a molecule contributes approximately one Lorentz line to the spectra. We will not use the same Lorentz parameters for all atoms. The width will e.g. depend on the atom_id and possibly also on the amino acid the atom is part of.
+4.  Our basic assumption is that each atom in a molecule contributes approximately one Lorentz line to the spectra. We will not use the same Lorentz parameters for all atoms. The width will, e.g., depend on the atom_id and possibly also on the amino acid the atom is part of.
 
     Make a function `peak_width(amino, atom_id)` that returns the width for an atom in a specic amino acide and having a specific atom_id. If atom_id is H the width is 6 (note this is only when the atom_id is H and not for all atoms of type H). If (amino, atom_id) is one of the following four pairs (ASN, HD21), (ASN, HD22), (GLN, HE21), (GLN, HE22) the width is 25. For all other atom_id's the width is 4.
 
@@ -46,7 +46,7 @@ This project consists of the below tasks. Please remember to split your code int
 
     Plot the peaks for the three atoms and assigned chemical shifts (PHE, H, 3481 Hz), (ASN, HD21, 3053 Hz), and (ILE, HA, 1673 Hz). Furthermore plot the sum of the three peaks.
 
-6.  Create a function `read_molecule` that reads a list of atoms for a single protein from a CSV-file, where each row stores the description of an atom in the protein (most of the columns will not be used in this project).  You can e.g. store each atom as a dictionary mapping column names to row values (_Hint_: use `zip`) or read the file as a `pandas` data frame.
+6.  Create a function `read_molecule` that reads a list of atoms for a single protein from a CSV-file, where each row stores the description of an atom in the protein (most of the columns will not be used in this project).  You can, e.g., store each atom as a dictionary mapping column names to row values (_Hint_: use `zip`) or read the file as a `pandas` data frame.
 
 7.  Read in the molecule description of the NFGAIL protein from the file [NFGAIL.csv](NFGAIL.csv).  For each of the 44 H-atoms create a peak assuming input<sub>MHz</sub> = 400.13 MHz. The relevant columns are `Atom_ID`, `Comp_ID` (= amino acid), and `Val`. The column `Val` is the chemical shift in ppm, parts per million, but this value should be converted to Hz for calculations. To get the shift in Hz, multiply the `Val` value by input<sub>MHz</sub>.
 
@@ -134,7 +134,7 @@ In the previous tasks you were given CSV-files with the description of proteins 
 
 15.  Write a function `csv_extract` that given a value _Entry_ID_, from Atom_chem_shift.csv extracts all rows with value _Entry_ID_ in column `Entry_ID` and outputs the resulting rows to a new CSV-file. Test this with _Entry_ID_ = 68  and _Entry_ID_ = 6203. The result for _Entry_ID_ = 68 should be the 556 atoms as provided in the file [68_ubiquitin.csv](68_ubiquitin.csv) (but with additional columns). The result for _Entry_ID_ = 6203 should be a file with a header row plus 329 data rows (atoms) for ThrB12-DKP-insulin.
 
-     _Hint_: Avoid reading the whole table into memory. If you e.g. read the complete table using Pandas, the data will take up memory &asymp; 3 &times; file size. Instead scan through the file using the `csv` module and only have the current line in memory. Scanning through the 700+ MB should be possible within in the order of a minute.
+     _Hint_: Avoid reading the whole table into memory. If you, e.g., read the complete table using Pandas, the data will take up memory &asymp; 3 &times; file size. Instead scan through the file using the `csv` module and only have the current line in memory. Scanning through the 700+ MB should be possible within in the order of a minute.
 
 16.  Update the function `split_comps` to be able to handle more than one chain of amino acids. In particular each comp should now be identified not only by Seq_ID but by the pair (Entity_ID, Seq_id).
 

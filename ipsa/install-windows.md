@@ -16,7 +16,7 @@ At [www.python.org/downloads/windows](https://www.python.org/downloads/windows)
 other versions are available, e.g., the "Windows installer (32-bit)", 
 that limits your programs to using 2GB of RAM.
 
-Additional **Python packages** are installed using the module "pip", included in the above download. To e.g. install the _SciPy_ package that will be used in the course (see [SciPy.org](https://www.scipy.org) for more information on the package):
+Additional **Python packages** are installed using the module "pip", included in the above download. To, e.g., install the _SciPy_ package that will be used in the course (see [SciPy.org](https://www.scipy.org) for more information on the package):
 
 * Open a Command Prompt (Windows-key + type "cmd")
 * Run "python -m pip install scipy"
@@ -29,8 +29,8 @@ A Python program program can be **executed** in several ways.
 2. Open the program in IDLE and press F5 to "Run Module".
 3. Execute the program from a Windows shell:
     - Open a Command Prompt (Windows-key + type "cmd")
-    - Change to the relevant folder, e.g. "cd C:\Users\ _username_ \Desktop\"
-    - Run the python program (here test.py on your desktop) using e.g. "python test.py"
+    - Change to the relevant folder, e.g., "cd C:\Users\ _username_ \Desktop\"
+    - Run the python program (here test.py on your desktop) using, e.g., "python test.py"
 
 ## Anaconda - an easy start to Python
 
@@ -49,11 +49,11 @@ PyPy is an alternative implementation of the Python language that is often faste
 * Open [pypy.org](https://pypy.org)
 * Select "Download PyPy"
 * Find the section with the most recent Python 3 implementation	and download the Windows binary (64bit) (possibly [https://downloads.python.org/pypy/pypy3.12-v8.1.1-win64.zip](https://downloads.python.org/pypy/pypy3.12-v8.1.1-win64.zip)).
-* Unzip the download folder and move the folder to an appropriate place, e.g. C:\Program Files\
+* Unzip the download folder and move the folder to an appropriate place, e.g., C:\Program Files\
 * Add the PyPy folder to your path:
     * Windows-key + "Edit the system environment variables"
     * Select "Environment variables"
     * Select "Path"
-    * Select "New" and add the path to the folder with pypy3.exe, e.g. C:\Program Files\pypy3.12-v8.1.1-win64\
+    * Select "New" and add the path to the folder with pypy3.exe, e.g., C:\Program Files\pypy3.12-v8.1.1-win64\
 
-The speed improvements of PyPy over CPython are due to the usage of the Just-In-Time compilation technique, that e.g. also is used inside the Google Chrome browser for executing JavaScript (see the Wikipedia page on [Chrome V8](https://en.wikipedia.org/wiki/Chrome_V8) and by Java Virtual Machines for executing Java programs (bytecode) (see more on [Just-In-Time compilation](https://en.wikipedia.org/wiki/Just-in-time_compilation) on Wikipedia).
+The speed improvements of PyPy over CPython are due to the usage of the Just-In-Time compilation technique, that, e.g., also is used inside the Google Chrome browser for executing JavaScript (see the Wikipedia page on [Chrome V8](https://en.wikipedia.org/wiki/Chrome_V8) and by Java Virtual Machines for executing Java programs (bytecode) (see more on [Just-In-Time compilation](https://en.wikipedia.org/wiki/Just-in-time_compilation) on Wikipedia).

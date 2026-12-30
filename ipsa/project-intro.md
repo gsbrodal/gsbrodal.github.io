@@ -4,7 +4,7 @@ The goal of the final project is to do some concrete Python implementation and d
 
 * _Python code_. Either plain Python 3 code in one or more .py files, or Python 3 code embedded into a Jupyter file.
 * _A report_ - **maximum 4 pages**. The front page must contain the information listed below (the front page does not count towards the page count).
-* _Visualization of data_. E.g. matplotlib output. The plots should be included in an appendix to the report, that does not count towards the page count, or alternatively embedded in a Jupyter file.
+* _Visualization of data_. E.g., matplotlib output. The plots should be included in an appendix to the report, that does not count towards the page count, or alternatively embedded in a Jupyter file.
 
 ## Project report
 
@@ -47,7 +47,7 @@ The project deliverables will be scored according to the below rubric.
       <td>No code, or code where no part computes the required</td>
       <td>Some elementary parts of the code work, but significant parts do not work</td>
       <td>Most essential parts of the code work, but the code does not completely solve the problem addressed</td>
-      <td>Overall good code, but space for improvement, e.g. missing
+      <td>Overall good code, but space for improvement, e.g., missing
 	documentation, code could be made clearer</td>
       <td>Complete code, well structured, good use of modules, clear
 	variable names, good documentation, PEP8 compliant</td>

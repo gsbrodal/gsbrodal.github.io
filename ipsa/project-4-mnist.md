@@ -4,7 +4,7 @@
        
 In this project we are going to create a very simple _neural network_ (_linear classifier_) to identify the  handwritten digits from the MNIST database - often considered the "Hello World" problem in neural networks.
 In this problem we are given grayscale images of size 28 &times; 28 showing handwritten digits and are going to classify them into the 10 _classes_ 0&nbsp;-&nbsp;9, depending on the digit depicted in the image.  The MNIST database consists of 60.000 images to train your network on and 10.000 images to test the
-quality (accuracy) of the resulting network. For all images the correct label 0&nbsp;-&nbsp;9 is part of the database.  There exist many of-the-shelf modules for this problem in Python, e.g.
+quality (accuracy) of the resulting network. For all images the correct label 0&nbsp;-&nbsp;9 is part of the database.  There exist many of-the-shelf modules for this problem in Python, e.g.,
 [Keras](https://keras.io),
 [TensorFlow](https://www.tensorflow.org),
 [scikit](https://scikit-learn.org/stable/modules/neural_networks_supervised.html#), and
@@ -48,7 +48,7 @@ In the follow we will apply the cost measure _mean squared error_ to evalutate h
 
 > cost(_a_, _y_) = sum<sub>_i_</sub> ((_a_<sub>_i_</sub> - _y_<sub>_i_</sub>)<sup>2</sup>) / 10
 
-We use the mean squared error because is has an easy computable derivative, although better cost functions exist for this learning problem, e.g. softmax.
+We use the mean squared error because is has an easy computable derivative, although better cost functions exist for this learning problem, e.g., softmax.
 
 Below you will be asked to compute weights (_A_, _b_) using back propagation.  To get started, a set of weights (_A_, _b_) is available as [mnist_linear.weights](mnist_linear.weights). The weights were generated using the short program [mnist_keras_linear.py](mnist_keras_linear.py) using the neural networks API [Keras](https://keras.io/) running on top of Google's TensorFlow.  The network achieves around 92% accuracy on the MNIST test set (you should not expect to reach this level, since this network is trained using the softmax cost function).
 
@@ -108,11 +108,11 @@ The third group of tasks is to train your own linear classifier network, i.e.  t
 
 18. Create a function `learn(images, labels, epochs, batch_size)` to train an initially random network on a set of image vectors and labels. First initialize the network to contain random weights: each value of _b_ to be a uniform random value in [0, 1], and each value in _A_ to be a uniform random value in [0, 1&nbsp;/&nbsp;784].  Then perform `epochs` epochs, each epoch consiting of partitioning the input into batches of `batch_size` images, and calling `update` with each of the batches. Try running your learning function with `epochs=5` and `batch_size=100` on the MNIST training set train-images and train-labels. 
 
-    _Hint_. The above computation can take a long time, so print regularly a status of the current progress of the network learning, e.g. by evaluating the network on (a subset of) the test images t10k-images. Regularly save the best network seen so far.
+    _Hint_. The above computation can take a long time, so print regularly a status of the current progress of the network learning, e.g., by evaluating the network on (a subset of) the test images t10k-images. Regularly save the best network seen so far.
 
 Here are some additional optional tasks. Feel free to come up with your own (other networks, other optimization strategies, other loss  functions, ...).
 
-19. _Optional_.  Instead of using the mean squared error as the cost function try to use the _categorical cross entropy_ (see e.g. this [blog](https://gombru.github.io/2018/05/23/cross_entropy_loss)): On output _a_ where the expected output is the categorical vector _y_, the categorical cross entropy is defined as _CE_(_y_, _softmax_(_a_)), where _softmax_(_a_)<sub>_i_</sub> = _e_<sup>_a_<sub>_i_</sub></sup> / (&sum;<sub>_j_</sub> _e_<sup>_a_<sub>_j_</sub></sup>) and the _cross entropy_ is defined as _CE_(_y_, _&acirc;_) = - &sum;<sub>_i_</sub> (_y_<sub>_i_</sub> &middot; log _&acirc;_<sub>_i_</sub>).
+19. _Optional_.  Instead of using the mean squared error as the cost function try to use the _categorical cross entropy_ (see, e.g., this [blog](https://gombru.github.io/2018/05/23/cross_entropy_loss)): On output _a_ where the expected output is the categorical vector _y_, the categorical cross entropy is defined as _CE_(_y_, _softmax_(_a_)), where _softmax_(_a_)<sub>_i_</sub> = _e_<sup>_a_<sub>_i_</sub></sup> / (&sum;<sub>_j_</sub> _e_<sup>_a_<sub>_j_</sub></sup>) and the _cross entropy_ is defined as _CE_(_y_, _&acirc;_) = - &sum;<sub>_i_</sub> (_y_<sub>_i_</sub> &middot; log _&acirc;_<sub>_i_</sub>).
     
     In `update` the derivative of the cost function w.r.t. output _a_<sub>_j_</sub> should be replaced by _e_<sup>_a_<sub>_j_</sub></sup> /(&sum;<sub>_k_</sub> _e_<sup>_a_<sub>_k_</sub></sup>) - _y_<sub>_j_</sub>.
 
@@ -127,7 +127,7 @@ Here are some additional optional tasks. Feel free to come up with your own (oth
 
     _Hint_. `np.argmax(test_images.reshape(10000, 28 * 28) @ A + b, axis=1)` computes the predictions for all tests images, if they are all in one NumPy array with shape (10000, 28, 28).
 
-22. _Optional_: Compare your pure Python solution with your Numpy implementation (if you did the above optional task) and/or the solution using Keras, e.g. on running time, accuracy achieved, epochs.
+22. _Optional_: Compare your pure Python solution with your Numpy implementation (if you did the above optional task) and/or the solution using Keras, e.g., on running time, accuracy achieved, epochs.
 
 23. _Optional_: Try to take a picture of your own handwritten letters and see if your program can classify your digits. It is important that you preprocess your images to the same nomalized format as the original MNIST data: Images should be 28 &times; 28 pixels where each pixel is represented by an 8-bit greyscale value where 255 is black and 0 is white. The center of mass should be in the center of the image.  In the test data all images were first scaled to fit in a 20 &times; 20 box, and then padded with eight rows and columns with zeros to make the center of mass the center of the image.
 

@@ -1,6 +1,6 @@
 # Python videos
 
-There are numerous videos available on the Internet on Python, e.g. on [Youtube](https://www.youtube.com/results?search_query=python) and [PyVideo.org](http://pyvideo.org).
+There are numerous videos available on the Internet on Python, e.g., on [Youtube](https://www.youtube.com/results?search_query=python) and [PyVideo.org](http://pyvideo.org).
 
 ## Some technical Python videos
 
