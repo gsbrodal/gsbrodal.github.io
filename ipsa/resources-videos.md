@@ -15,14 +15,14 @@ There are numerous videos available on the Internet on Python, e.g. on [Youtube]
   allowfullscreen="">
 </iframe>
 
-Raymond Hettinger, _What make Python Awesome ?_, Keynote talk at PyCon US 2013. [42:56]
+Raymond Hettinger, _Transforming Code Into Beautiful, Idiomatic Python ?_, Keynote talk at PyCon US 2013. [42:56]
 </div>
 
 <div markdown="1" class="float-left">
 <iframe
   width="177"
   height="100"
-  src="https://www.youtube.com/embed/wf-BqAjZb8M"
+  src="https://www.youtube.com/embed/anrOzOapJ2E"
   frameborder="0"
   gesture="media"
   allow="encrypted-media"
