@@ -37,7 +37,7 @@ A Python program program can be **executed** in several ways.
 Anaconda wrote on their [webpage](https://www.anaconda.com) that it is "The Most Popular Python Data Science Platform". Anaconda bundles Python, a lot of libraries, and the [Spyder IDE](https://github.com/spyder-ide). To install Anaconda:
 
 * Open [www.anaconda.com/download](https://www.anaconda.com/download)
-* Choose your installation to download
+* Choose your package to download
 * Run the downloaded application, e.g., Anaconda3-2026.07-1-Windows-x86_64.exe
 
 _Note_: Anaconda does not necessarily support the most recent version of Python provided at [python.org](https://www.python.org).

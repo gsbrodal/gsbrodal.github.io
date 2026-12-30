@@ -1,18 +1,22 @@
 # Information on Final Project
 
-The goal of the final project is to do some concrete Python implementation and documenting it in a short **report** and **video**.  The project can be done in groups with 1-3 students.  There are three deliverables for the final project that should be handed in:
+The goal of the final project is to do some concrete Python implementation and documenting it in a short **report** and **video**.  The project can be done in groups with 1-3 students.  There are four deliverables for the final project that should be handed in:
 
 * _Python code_. Either plain Python 3 code in one or more .py files, or Python 3 code embedded into a Jupyter file.
+
 * _A report_ - **maximum 4 pages**. The front page must contain the information listed below (the front page does not count towards the page count).
+
 * _Visualization of data_. E.g., matplotlib output. The plots should be included in an appendix to the report, that does not count towards the page count, or alternatively embedded in a Jupyter file.
+
+* _Video_. An approximate **3-5 minutes** video where you demonstrate and explain your code.
 
 ## Project report
 
 The project report must contain the below front page (not counted in the 4 pages). Make sure you read and understand the note on plagiarism.  The report can be written in Danish and English.
 
-> [project-front-page.pdf](project-front-page.pdf) |
-> [project-front-page.docx](project-front-page.docx) |
-> [project-front-page.tex](project-front-page.tex)
+* [project-front-page.pdf](project-front-page.pdf) |
+  [project-front-page.docx](project-front-page.docx) |
+  [project-front-page.tex](project-front-page.tex)
 
 ## Project submission
 
@@ -43,7 +47,7 @@ The project deliverables will be scored according to the below rubric.
   </thead>
   <tbody>
     <tr>
-      <th>Code<br>50%</th>
+      <th>Code<br>40%</th>
       <td>No code, or code where no part computes the required</td>
       <td>Some elementary parts of the code work, but significant parts do not work</td>
       <td>Most essential parts of the code work, but the code does not completely solve the problem addressed</td>
@@ -53,7 +57,7 @@ The project deliverables will be scored according to the below rubric.
 	variable names, good documentation, PEP8 compliant</td>
     </tr>
     <tr>
-      <th>Visualization<br>25%</th>
+      <th>Visualization<br>20%</th>
       <td>No visualization</td>
       <td>Very few or very unclear visualizations</td>
       <td>Some visualizations illustrating basic idea</td>
@@ -62,17 +66,29 @@ The project deliverables will be scored according to the below rubric.
 	solved and supporting the conclusions drawn</td>
     </tr>
     <tr>
-      <th>Report<br>25%</th>
+      <th>Report<br>20%</th>
       <td>No report</td>
       <td>Very unpolished report, missing structure, no clear
-	conclusions, major misunderstandings</td>
+        	conclusions, major misunderstandings</td>
       <td>The basic ideas are described but details are missing</td>
       <td>Overall good report but for some aspects the level of detail/precision could be higher</td>
-      <td>Solid report, containing reflection upon the implementation
-	done, discussion of the Python modules used, the design choices
-	made, discussion of the structure of the code, what were the
-	hardest parts, what is missing, and discussion of testing and
-	visualization</td>
+      <td>Solid report, containing reflection upon the implementation done, 
+          discussion of the Python modules used, the design choices made, 
+          discussion of the structure of the code, what were the hardest parts, 
+          what is missing, and discussion of testing and visualization</td>
+    </tr>
+    <tr>
+      <th>Video<br>20%</th>
+      <td>No video</td>
+      <td>Very unpolished video, missing structure, communication not clear, 
+          major misunderstandings</td>
+      <td>The basic ideas are described but details are missing</td>
+      <td>Overall good video but for some aspects the level of detail/precision could be higher</td>
+      <td>Solid video, clearly showing that the program works correctly, 
+          clear explanations of how the program works, 
+          demonstrates how the program runs on various inputs 
+          (e.g., easy/hard, small/big, general/special cases)
+      </td>
     </tr>
   </tbody>
 </table>
